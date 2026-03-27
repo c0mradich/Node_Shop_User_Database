@@ -1,0 +1,31 @@
+/* Fonts */
+@font-face{
+    font-family: 'Oswald';
+    src: url('/fonts/Oswald-VariableFont_wght.ttf');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Default Styles */
+
+
+body{
+    background-color: #F3FF84;
+}
+
+header{
+    text-align: center;
+    letter-spacing: 1px;
+    font-family: 'Oswald', sans-serif;
+    color: #DD7D2E;
+}
+
+header h1{
+    margin: 5px;
+    padding: 0;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,43 @@
+table {
+  border-collapse: collapse;
+  width: 100%;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #FFF9D6; /* мягкий кремовый */
+  font-family: Arial, sans-serif;
+}
+
+thead {
+  background: linear-gradient(90deg, #DD7D2E, #B85C1F); /* градиент оранжевых оттенков */
+  color: #fff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+th, td {
+  padding: 12px 16px;
+  text-align: left;
+  color: #DD7D2E; /* основной текст */
+}
+
+th{
+    color: #F3FF84;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #FFF4B2; /* чуть светлее для полосатости */
+}
+
+tbody tr:hover {
+  background-color: #FFC966; /* подсветка при наведении */
+  transition: background-color 0.3s;
+}
+
+caption {
+  caption-side: top;
+  padding: 8px;
+  font-size: 1.3em;
+  font-weight: bold;
+  color: #B85C1F; /* более тёмный оранжевый */
+}
